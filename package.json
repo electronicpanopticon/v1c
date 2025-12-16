@@ -1,0 +1,36 @@
+{
+  "name": "v1c",
+  "version": "1.0.0",
+  "description": "Version 1 Coin POC",
+  "main": "index.js",
+  "scripts": {
+    "compile": "truffle compile",
+    "start": "cd client && yarn start",
+    "test": "truffle test"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/electronicpanopticon/v1c.git"
+  },
+  "author": "Christoph",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/electronicpanopticon/v1c/issues"
+  },
+  "homepage": "https://github.com/electronicpanopticon/v1c#readme",
+  "dependencies": {},
+  "devDependencies": {
+    "babel-polyfill": "^6.26.0",
+    "babel-register": "^6.26.0",
+    "bn.js": "^4.11.8",
+    "chai": "^4.2.0",
+    "chai-as-promised": "^7.1.1",
+    "dotenv": "^7.0.0",
+    "ganache-cli": "^6.4.2",
+    "mocha-logger": "^1.0.6",
+    "openzeppelin-solidity": "^2.2.0",
+    "openzeppelin-test-helpers": "^0.3.1",
+    "truffle": "^5.0.11",
+    "truffle-hdwallet-provider": "^1.0.6"
+  }
+}
